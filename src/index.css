@@ -1,0 +1,194 @@
+/** Imports **/
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600;700;800&family=Aref+Ruqaa:wght@400;700&family=Marck+Script&display=swap');
+
+/* @import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@200;300;400;500;600;700;800&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap'); */
+
+@import "tailwindcss";
+
+/** Variables **/
+
+:root {
+  --section-y-padding: 65px;
+  --container-padding: 32px;
+  --card-padding: 24px;
+
+  --heading-font: "Alexandria", sans-serif;
+  --text-font: "Alexandria", sans-serif;
+
+    /* --heading-font: "Cormorant Garamond", serif;
+  --text-font: "Alexandria", sans-serif;
+  --arabic-heading-font: "Aref Ruqaa", serif; */
+  
+  /* Light theme */
+  --primary: #B89A5A;
+  --primary-hover: #A88A4D;
+  --primary-active: #927745;
+  --primary-light: #EAE2D1;
+  --primary-inverse: #171717;
+
+  --bg-main: #F4F1EA;
+  --bg-secondary: #FBFAF7;
+  --bg-surface: #FFFFFF;
+  --bg-layout: #EEEAE2;
+
+  --text-main: #171717;
+  --text-muted: #77736B;
+  --text-light: #A7A196;
+  --text-inverse: #F4F1EA;
+
+  --main-color: #171717;
+  --inverse-main-color: #F4F1EA;
+
+  --bg-ball-1: #171717;
+  --bg-ball-2: #77736B;
+  --bg-ball-3: #B89A5A;
+  
+  --ball-1: #B89A5A;
+  --ball-2: #77736B;
+  --ball-3: #F4F1EA;
+}
+
+.dark {
+  /* Dark theme */
+  --primary: #B89A5A;
+  --primary-hover: #C8AD73;
+  --primary-active: #A88A4D;
+  --primary-light: #393326;
+  --primary-inverse: #F4F1EA;
+
+  --bg-main: #171717;
+  --bg-secondary: #1D1D1C;
+  --bg-surface: #242424;
+  --bg-layout: #111111;
+
+  --text-main: #F4F1EA;
+  --text-muted: #B6B0A4;
+  --text-light: #8D887E;
+  --text-inverse: #171717;
+
+  --main-color: #F4F1EA;
+  --inverse-main-color: #171717;
+
+  --bg-ball-1: #B89A5A;
+  --bg-ball-2: #77736B;
+  --bg-ball-3: #242424;
+
+  --ball-1: #C8AD73;
+  --ball-2: #A7A196;
+  --ball-3: #242424;
+}
+
+@theme {
+  /* Main */
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-active: var(--primary-active);
+  --color-primary-light: var(--primary-light);
+  --color-primary-inverse: var(--primary-inverse);
+
+  /* Backgrounds */
+  --color-bg-main: var(--bg-main);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-bg-surface: var(--bg-surface);
+  --color-bg-layout: var(--bg-layout);
+
+  /* Text */
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-text-light: var(--text-light);
+  --color-text-inverse: var(--text-inverse);
+
+  /* Spacing */
+  --spacing-section-y-padding: var(--section-y-padding);
+  --spacing-container-padding: var(--container-padding);
+  --spacing-card-padding: var(--card-padding);
+
+  /* Fonts */
+  --font-heading: var(--heading-font);
+  --font-text: var(--text-font);
+
+  /* else */
+  --color-main-color: var(--main-color);
+  --color-inverse-main-color: var(--inverse-main-color);
+  --color-black: #171717;
+  --color-white: #F4F1EA;
+
+  --color-ball-1: var(--ball-1);
+  --color-ball-2: var(--ball-2);
+  --color-ball-3: var(--ball-3);
+  
+  --color-bg-ball-1: var(--bg-ball-1);
+  --color-bg-ball-2: var(--bg-ball-2);
+  --color-bg-ball-3: var(--bg-ball-3);
+}
+
+/** global **/
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-text);
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.container { /* xsm */
+  padding: 0 15px;
+  margin: 0 auto;
+}
+@media (min-width: 768px) { /* sm */
+  .container {
+    padding: 0 20px;
+    width: 750px;
+  }
+}
+@media (min-width: 992px) { /* md */
+  .container {
+    width: 970px;
+  }
+}
+@media (min-width: 1200px) { /* lg */
+  .container {
+    padding: 0 25px;
+    width: 1170px;
+  }
+}
+
+
+.font-signature {
+  font-family: "Marck Script", var(--font-heading);
+}
+
+
+.cScroll::-webkit-scrollbar {
+  width: 8px;
+}
+
+.cScroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+}
+
+.cScroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background 0.2s ease;
+}
+
+.cScroll::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary, #3b82f6);
+}
+
+.cScroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+
