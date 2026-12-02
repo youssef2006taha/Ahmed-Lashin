@@ -5,6 +5,8 @@ import Container from "../common/Container";
 import SocialIcon from "../common/SocialIcon";
 import logo from "../../../public/bigLogo.png";
 
+const smallLogoSrc = `${import.meta.env.BASE_URL}smallLogo.png`;
+
 export default function Footer({ data, navs }) {
   const footerLinkClass =
     "w-fit text-xs text-text-muted transition-colors hover:text-primary";
@@ -27,7 +29,7 @@ export default function Footer({ data, navs }) {
               />
 
               <div className="md:hidden flex shrink-0 items-center gap-3">
-                <img src="../../../public/smallLogo.png" className="h-20" alt="" />
+                <img src={smallLogoSrc} className="h-20" alt="" />
                 <span className="flex flex-col gap-1">
                   <strong className="font-text text-xl tracking-wide">
                     {data.brandName}

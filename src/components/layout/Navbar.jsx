@@ -6,6 +6,8 @@ import { closeMobileMenu, toggleMobileMenu } from "../../features/ui/uiSlice";
 import ThemeToggle from "../ui/ThemeToggle";
 import LanguageSwitcher from "../ui/LanguageSwitcher";
 
+const smallLogoSrc = `${import.meta.env.BASE_URL}smallLogo.png`;
+
 export default function Navbar({ data, navs }) {
   const dispatch = useDispatch();
   const open = useSelector((state) => state.ui.isMobileMenuOpen);
@@ -44,7 +46,7 @@ export default function Navbar({ data, navs }) {
           className=" flex shrink-0 items-center gap-3"
           onClick={() => dispatch(closeMobileMenu())}
         >
-          <img src="../../../public/smallLogo.png" className="h-12" alt="" />
+          <img src={smallLogoSrc} className="h-12" alt="" />
           <span className="hidden sm:flex flex-col gap-1">
             <strong className="font-text text-xs tracking-wide">
               {data.brandName}

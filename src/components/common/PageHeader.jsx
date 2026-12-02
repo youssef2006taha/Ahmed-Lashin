@@ -1,7 +1,7 @@
 import Container from './Container';
 import ColorfulBgCircles from '../ui/ColorfulBgCircles';
-import logo from "../../../public/smallLogo.png"
 
+const smallLogoSrc = `${import.meta.env.BASE_URL}smallLogo.png`;
 
 export default function PageHeader({ data }) {
   return (
@@ -17,7 +17,7 @@ export default function PageHeader({ data }) {
         className="z-0"
       />
       <img
-        src={logo}
+        src={smallLogoSrc}
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute left-0 top-1/2 z-0 h-[min(85vw,720px)] w-[min(85vw,720px)] -translate-x-1/2 -translate-y-1/2 opacity-[0.07] select-none"
