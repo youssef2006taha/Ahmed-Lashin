@@ -2,10 +2,11 @@ import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { useSelector } from 'react-redux';
 import Container from '../../../components/common/Container';
 import SectionHeading from '../../../components/common/SectionHeading';
-import ProjectCard from '../../../components/common/ProjectCard';
 import Button from '../../../components/ui/Button';
+import GalleryCard from '../../../components/common/GalleryCard';
+import { projectsImgs } from '../../../utils/projectsImgs';
 
-export default function ProjectsSection({ data, projectData, commonData }) {
+export default function ProjectsSection({ data, commonData }) {
   const isArabic = useSelector((state) => state.lang.currentLang === 'ar');
 
   return (
@@ -21,11 +22,11 @@ export default function ProjectsSection({ data, projectData, commonData }) {
           </Button>
         </div>
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {projectData.items.slice(0, 3).map((project) => (
-            <ProjectCard
-              key={project.id}
-              data={project}
-              commonData={commonData}
+          {projectsImgs.slice(0, 3).map((image, index) => (
+            <GalleryCard
+              key={image}
+              image={image}
+              index={index}
             />
           ))}
         </div>

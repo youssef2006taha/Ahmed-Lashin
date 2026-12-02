@@ -1,25 +1,18 @@
-import { useRef } from "react";
 import { Snackbar, Alert } from "@mui/material";
 import { useDispatch, useSelector } from "react-redux";
-import { clearToast, hideToast } from "../../features/ui/toast/toastSlice";
+import { clearToast, hideToast } from "../../features/toast/toastSlice";
 
 function Toast() {
   const dispatch = useDispatch();
   const { open, message, severity } = useSelector((state) => state.toast);
-
-  const lastMessage = useRef("");
-  const lastSeverity = useRef("info");
-
-  if (message) lastMessage.current = message;
-  if (severity) lastSeverity.current = severity;
 
   const closeHandler = (event, reason) => {
     if (reason === "clickaway") return;
     dispatch(hideToast());
   };
 
-  const getBorderColor = () => {
-    switch (lastSeverity.current) {
+  const getBorderColor = (toastSeverity) => {
+    switch (toastSeverity) {
       case "success":
         return "!border-emerald-500/30 !text-emerald-400";
       case "warning":
@@ -47,7 +40,7 @@ function Toast() {
     >
       <Alert
         onClose={closeHandler}
-        severity={lastSeverity.current}
+        severity={severity || "info"}
         variant="outlined"
         className={`
           !flex !items-center !gap-3
@@ -56,10 +49,10 @@ function Toast() {
           !border !shadow-2xl
           !font-medium !text-sm sm:!text-base
           !text-text-muted transition-all duration-300
-          ${getBorderColor()}
+          ${getBorderColor(severity)}
         `}
       >
-        {lastMessage.current}
+        {message}
       </Alert>
     </Snackbar>
   );

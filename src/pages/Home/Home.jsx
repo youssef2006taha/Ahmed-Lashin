@@ -17,7 +17,6 @@ export default function Home({ data }) {
       />
       <ProjectsSection
         data={data.home}
-        projectData={data.projects}
         commonData={data.common}
       />
       <WhySection data={data.home} />

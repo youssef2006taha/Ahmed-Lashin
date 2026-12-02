@@ -36,13 +36,40 @@ export const en = {
       languageLabel: 'عربي',
     },
     footer: {
-      brandName: 'Ahmed Lashin',
-      brandDescriptor: 'Integrated Finishing & Contracting',
-      note: 'Integrated finishing and general contracting concept demo.',
-      links: 'Explore',
-      socialTitle: 'Get in touch',
-      rights: 'Demo concept · All rights reserved',
-      backToTop: 'Back to top',
+      brandName: "Ahmed Lashin",
+      brandDescriptor: "Integrated Finishing & Contracting",
+      note: "We provide professional finishing, decoration, and general contracting services with a focus on quality and attention to detail.",
+      links: "Explore",
+      socialTitle: "Connect With Us",
+      socials: [
+        {
+          name: "Facebook",
+          icon: "facebook",
+          href: "https://www.facebook.com/share/1FaVoSehDc/",
+        },
+        {
+          name: "TikTok",
+          icon: "tiktok",
+          href: "https://www.tiktok.com/@user1819493451460?_r=1&_t=ZS-9BmRJVSob3s",
+        },
+        {
+          name: "Email",
+          icon: "email",
+          href: "mailto:ahmed.lashin.w@gmail.com",
+        },
+        {
+          name: "Phone",
+          icon: "phone",
+          href: "tel:+201119888609",
+        },
+        {
+          name: "Location",
+          icon: "location",
+          href: "https://maps.app.goo.gl/PTSiqQQffPaDMCZ39",
+        },
+      ],
+      rights: "All Rights Reserved.",
+      backToTop: "Back to Top",
     },
   },
   home: {
@@ -141,89 +168,31 @@ export const en = {
       residential: 'Residential',
       commercial: 'Commercial',
     },
-    items: [
-      {
-        id: 'still-house',
-        title: 'The Still House',
-        type: 'Residential concept',
-        description:
-          'A calm, light-filled home built around natural textures and a measured palette.',
-      },
-      {
-        id: 'atelier-corner',
-        title: 'Atelier Corner',
-        type: 'Commercial concept',
-        description:
-          'A welcoming studio concept combining warm surfaces and clean architectural lines.',
-      },
-      {
-        id: 'sculpted-living',
-        title: 'Sculpted Living',
-        type: 'Residential concept',
-        description:
-          'A contemporary living space where material and light take the lead.',
-      },
-      {
-        id: 'courtyard-office',
-        title: 'The Courtyard Office',
-        type: 'Commercial concept',
-        description:
-          'A modern workplace concept with relaxed meeting areas and thoughtful lighting.',
-      },
-      {
-        id: 'quiet-form',
-        title: 'Quiet Form',
-        type: 'Residential concept',
-        description:
-          'Soft neutrals and tactile finishes create an understated home interior.',
-      },
-      {
-        id: 'gather-grain',
-        title: 'Gather & Grain',
-        type: 'Commercial concept',
-        description:
-          'A hospitality concept centered on natural materials and a welcoming mood.',
-      },
-    ],
+    items: [],
   },
 
   contact: {
-    eyebrow: 'Get in touch',
-    title: 'Let’s talk about your next project.',
-    intro: 'Send an enquiry and share a little about the space you have in mind.',
-    detailsTitle: 'We would love to hear from you',
-    detailsText: 'Reach out by email or phone, or follow us on social media.',
-    emailLabel: 'Email',
-    email: 'ahmed.lashin.w@gmail.com',
-    phoneLabel: 'Phone',
-    phone: '01119888609',
-    phoneHref: '+201119888609',
-    whatsappLabel: 'WhatsApp',
-    whatsappHref: 'https://wa.me/201119888609',
-    socialTitle: 'Follow on social media',
-    socials: [
-      {
-        name: 'Facebook',
-        href: 'https://www.facebook.com/share/1FaVoSehDc/',
-        icon: 'facebook',
-      },
-      {
-        name: 'TikTok',
-        href: 'https://www.tiktok.com/@user1819493451460?_r=1&_t=ZS-9BmRJVSob3s',
-        icon: 'tiktok',
-      },
-    ],
+    eyebrow: "Get in touch",
+    title: "Let’s talk about your next project.",
+    intro: "Send an enquiry and share a little about the space you have in mind.",
+    detailsTitle: "We would love to hear from you",
+    detailsText: "Reach out by email or phone, or follow us on social media.",
+
+    email: "ahmed.lashin.w@gmail.com",
+    phone: "+201119888609",
+
+    location: "Al-Hamidiyah Village, Minya Al-Qamh, Sharqia, Egypt",
+    locationLink: "https://maps.app.goo.gl/PTSiqQQffPaDMCZ39",
+
+    socialTitle: "Follow on social media",
+
     form: {
-      title: 'Send an enquiry',
-      nameLabel: 'Full name',
-      namePlaceholder: 'Enter your name',
-      emailLabel: 'Email address',
-      emailPlaceholder: 'name@example.com',
-      phoneLabel: 'Phone number',
-      phonePlaceholder: '011XXXXXXXX',
-      messageLabel: 'Project details',
-      messagePlaceholder: 'Write your message here...',
-      submitBtn: 'Demo form',
+      namePlaceholder: "Name",
+      emailPlaceholder: "Email Address",
+      phonePlaceholder: "Phone No.",
+      messagePlaceholder: "Your Message...",
+      submitBtn: "Send Message",
     },
   },
+
 };

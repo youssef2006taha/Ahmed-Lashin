@@ -1,9 +1,29 @@
 import Container from './Container';
+import ColorfulBgCircles from '../ui/ColorfulBgCircles';
+import logo from "../../../public/smallLogo.png"
+
 
 export default function PageHeader({ data }) {
   return (
-    <section className="bg-bg-layout pt-25 pb-section-y-padding ">
-      <Container>
+    <section className="relative isolate overflow-hidden bg-bg-layout pt-25 pb-section-y-padding">
+      <ColorfulBgCircles
+        top="45%"
+        right="-8rem"
+        width={320}
+        height={320}
+        color="var(--color-ball-1)"
+        blur={100}
+        opacity={0.2}
+        className="z-0"
+      />
+      <img
+        src={logo}
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute left-0 top-1/2 z-0 h-[min(85vw,720px)] w-[min(85vw,720px)] -translate-x-1/2 -translate-y-1/2 opacity-[0.07] select-none"
+      />
+
+      <Container className="relative z-10">
         <span className="text-xs font-semibold tracking-wider text-primary">
           {data.eyebrow}
         </span>

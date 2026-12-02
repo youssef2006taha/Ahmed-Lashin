@@ -2,12 +2,13 @@ import { ArrowUpLeft, ArrowUpRight } from 'lucide-react';
 import { useSelector } from 'react-redux';
 import Button from '../ui/Button';
 import Container from './Container';
+import ColorfulBgCircles from '../ui/ColorfulBgCircles';
 
 export default function CallToAction({ data }) {
   const isArabic = useSelector((state) => state.lang.currentLang === 'ar');
 
   return (
-    <section className="py-section-y-padding bg-bg-secondary">
+    <section className="bg-linear-45 from-bg-layout to-bg-ball-3 py-section-y-padding">
       <Container className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
         <div>
           <h2 className="mb-2 text-3xl font-medium sm:text-4xl">{data.ctaTitle}</h2>

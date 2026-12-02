@@ -6,7 +6,7 @@ export default function Projects({ data }) {
   return (
     <>
       <ProjectsHeader data={data.projects} />
-      <GallerySection data={data.projects} commonData={data.common} />
+      <GallerySection />
       <CallToAction data={data.common} />
     </>
   );

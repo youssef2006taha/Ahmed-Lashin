@@ -11,9 +11,10 @@ function CustomInput({
   const { dir } = useSelector((state) => state.lang)
   const baseStyles = `
     w-full h-full px-4 py-3
-    rounded-2xl border outline-none
+    border border-t-primary border-2 outline-none
     placeholder:text-text-light transition-colors duration-500
     bg-linear-to-r from-primary/30 focus:to-ball-1/50 focus:placeholder:text-text-main/60
+    ${dir == "ltr" ? "border-l-primary" : "border-r-primary"}
     ${className}
     ${error ? "border-red-400/50" : "border-text-light/30"}
   `;

@@ -11,6 +11,8 @@ import Services from './pages/Services/Services';
 import Projects from './pages/Projects/Projects';
 import Contact from './pages/Contact/Contact';
 
+import Toast from './components/ui/Toast';
+
 function App() {
   const { theme } = useSelector((state) => state.ui);
   const { currentLang, dir } = useSelector((state) => state.lang);
@@ -35,6 +37,8 @@ function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
+
+      <Toast/>
     </>
   );
 }

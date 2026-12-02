@@ -4,29 +4,8 @@ import { services as serviceMetadata } from "./services";
 import { projects as projectMetadata } from "./projects";
 
 function createLanguageData(languageData) {
-  const { contact, layout } = languageData;
-
   return {
     ...languageData,
-    layout: {
-      ...layout,
-      footer: {
-        ...layout.footer,
-        socials: [
-          ...contact.socials,
-          {
-            name: contact.emailLabel,
-            href: `mailto:${contact.email}`,
-            icon: "mail",
-          },
-          {
-            name: contact.phoneLabel,
-            href: `tel:${contact.phoneHref}`,
-            icon: "phone",
-          },
-        ],
-      },
-    },
     services: {
       ...languageData.services,
       items: serviceMetadata.map((service) => ({
